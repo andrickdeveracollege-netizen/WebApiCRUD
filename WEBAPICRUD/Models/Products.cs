@@ -1,0 +1,11 @@
+﻿namespace WEBAPICRUD.Models
+{
+    public class Products
+    {
+        public int ProductId { get; set; }
+        public string Code { get; set; }
+        public string Name { get; set; }
+        public string Description { get; set; }
+        public decimal Price { get; set; }
+    }
+}
